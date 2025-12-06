@@ -1,0 +1,171 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+body{
+  background-color: #f8e1ba;
+}
+
+.mini-box-1{
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+  margin-top: 12px;
+}
+
+.sss-img{
+  width: 115px;
+  height: 40px;
+  cursor: pointer;
+  box-shadow: 5pxn 5px 5px #003459;
+}
+
+.box-1{
+  display: flex;
+  margin-top: 8px;
+  gap: 48px;
+}
+
+.dew{
+  color: #003459;
+  cursor: pointer;
+}
+
+.dew:hover{
+  color: rgb(93, 241, 241);
+  text-shadow: 5px 5px 5px aqua;
+  transition: 0.5s;
+}
+
+.sreach{
+  border: none;
+  gap: 10px;
+  display: flex;
+  color: black;
+  box-shadow: 5px 5px 5px gray;
+  border-radius: 20px;
+  transition: 0.5s;
+}
+
+.sreach:hover{
+  box-shadow: 5px 5px 5px aqua;
+  color: aqua;
+  border: none;
+  border: 2px solid aqua;
+  transition: 0.5s;
+}
+
+.inp{
+  border: 2px solid aquamarine;
+  margin-top: -10px;
+  border-radius: 20px;
+  background-color: #003459;
+  color: gray;
+  padding-left: 15px;
+}
+
+
+
+.btn-1{
+  width: 203px;
+  height: 44px;
+  border: none;
+  border-radius: 57px;
+  background-color: #003459;
+  border: 2px solid gray;
+  color: rgb(113, 110, 110);
+  transition: 0.5s;
+}
+
+.btn-1:hover{
+  box-shadow: 5px 5px 5px gray;
+  transition: 0.5s;
+  transform: scale(1.2);
+}
+
+.drb{
+  background-color: #f8e1ba;
+  border: none;
+  border: 2px solid #f8e1ba;
+  color: #003459;
+}
+
+
+.mini-tx-1{
+  color: #003459;
+  font-size: 60px;
+}
+
+.mini-tx-2{
+  width: 440px;
+  color: #003459;
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+.btm-1{
+  margin-top: 40px;
+  margin-left: 200px;
+}
+
+
+.btn-2{
+  width: 140px;
+  height: 48px;
+  border: none;
+  border-radius: 57px;
+  border:  2px solid #003459;
+  background-color: #f8e1ba;
+  color: #003459;
+}
+
+.btn-2:hover{
+  transform: scale(1.1);
+  transition: 0.5s;
+}
+
+.btn-3{
+  width: 140px;
+  height: 48px;
+  border: none;
+  border-radius: 57px;
+  background-color: #003459;
+  border: 2px solid gray;
+  color: #f8e1ba;
+  margin-left: 20px;
+}
+
+.btn-3:hover{
+  transform: scale(1.1);
+  transition: 0.5s;
+}
+
+.mini-box-2{
+  display: flex;
+  margin-left: 200px;
+  margin-top: 80px;
+}
+
+.dock{
+  width: 300px;
+  height: 200px;
+}
+
+.mmm{
+  width: 700px;
+  height: 400px;
+  margin-bottom: 120000px;
+}
+
+
+.txt-1{
+  padding-top: 20px;
+}
+
+.txt{
+  display: flex;
+  justify-content: space-between;
+}
